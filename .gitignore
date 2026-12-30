@@ -1,0 +1,9 @@
+@"
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.pem
+*.zip
+*.jar
+"@ | Out-File -FilePath .gitignore -Encoding utf8 -Append
